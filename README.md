@@ -9,12 +9,6 @@ Repositori ini berisi implementasi, pengujian, dan analisis komparatif antara **
 
 **Program Studi:** S1 Sains Data, FMIPA, Universitas Negeri Surabaya (2026)
 
-## Pembagian Kontribusi
-- **Laila:** Pengumpulan & *preprocessing* dataset CVRPLIB, pembentukan matriks jarak `EUC_2D`, fungsi *decoder* rute & perhitungan jarak, validasi solusi/kapasitas/kelayakan, serta rekap hasil eksperimen.
-- **Okta:** Representasi kromosom GA, inisialisasi populasi, fungsi *fitness*, *tournament selection*, *Order Crossover (OX)*, *swap mutation*, *elitism*, pengujian GA, serta *tuning* & analisis sensitivitas parameter GA.
-- **Alya:** Representasi partikel PSO, inisialisasi posisi & kecepatan, *random-key decoding*, fungsi *fitness*, pembaruan `Pbest`/`Gbest`/kecepatan/posisi, pengujian PSO, serta *tuning* & analisis sensitivitas parameter PSO.
-- **Pengerjaan Bersama:** Integrasi *pipeline* GA & PSO, pengujian kelayakan solusi, eksperimen 10 *run* per *instance*, perbandingan kualitas solusi & waktu komputasi (termasuk OR-Tools), grafik konvergensi, visualisasi rute terbaik, penyusunan laporan, dan finalisasi repositori.
-
 ## Dataset Uji (Augerat Set B)
 Pengujian dilakukan pada 4 *instance* *benchmark* (`EUC_2D`, kapasitas kendaraan `Q = 100`):
 - `B-n31-k5`: 30 pelanggan, 5 kendaraan, nilai acuan `672`
