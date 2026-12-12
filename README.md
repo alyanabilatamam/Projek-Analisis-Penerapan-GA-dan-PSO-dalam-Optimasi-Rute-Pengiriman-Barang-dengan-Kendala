@@ -43,7 +43,7 @@ Perbedaan ini terjadi karena representasi permutasi langsung pada GA dipadukan d
 Seluruh solusi yang dihasilkan oleh GA maupun PSO pada pengujian 10 *run* memenuhi seluruh batasan kelayakan CVRP (`100%` *feasible*): setiap pelanggan dikunjungi tepat satu kali, depot tidak muncul di tengah rute, jumlah rute tidak melebihi batas kendaraan `K`, dan total muatan tiap rute tidak melampaui kapasitas `100`.
 
 Dari sisi kestabilan hasil pada 10 *run*:
-- **GA** memiliki rata-rata jarak (`Average`) dan standar deviasi (`Std_Dev`) yang lebih baik dan lebih stabil daripada PSO di semua *instance* (misalnya pada `B-n31-k5`: rata-rata `719.8` dengan `Std_Dev` `25.280` pada GA vs. rata-rata `761.1` dengan `Std_Dev` `45.931` pada PSO; pada `B-n38-k6`: rata-rata `904.5` dengan `Std_Dev` `33.281` pada GA vs. rata-rata `1076.2` dengan `Std_Dev` `86.869` pada PSO)[cite: 2.2].
+- GA memiliki rata-rata jarak (`Average`) dan standar deviasi (`Std_Dev`) yang lebih baik dan lebih stabil daripada PSO di semua *instance* (misalnya pada `B-n31-k5`: rata-rata `719.8` dengan `Std_Dev` `25.280` pada GA vs. rata-rata `761.1` dengan `Std_Dev` `45.931` pada PSO; pada `B-n38-k6`: rata-rata `904.5` dengan `Std_Dev` `33.281` pada GA vs. rata-rata `1076.2` dengan `Std_Dev` `86.869` pada PSO)[cite: 2.2].
 - Variasi antar-*seed* pada kedua algoritma tetap ada karena sifat stokastik pencarian metaheuristik, namun penyebaran hasil PSO cenderung lebih lebar terutama pada *instance* berukuran lebih besar (`B-n35-k5` dan `B-n38-k6`)[cite: 2.2].
 
 ### 3. Efisiensi Waktu Komputasi dan Sensitivitas Parameter
